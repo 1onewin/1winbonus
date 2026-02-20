@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonus Preland</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    background: linear-gradient(180deg, #00103b 0%, #003366 100%); /* оттенки синего */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .poster-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+
+  .poster-container img {
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain; /* плакат полностью виден */
+    display: block;
+  }
+
+  .cta-container {
+    position: absolute;
+    bottom: 5%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .cta-button {
+    background: linear-gradient(90deg, #1e90ff, #00bfff);
+    padding: 18px 45px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #1e90ff, 0 0 40px #00bfff, 0 0 60px #1e90ff;
+    transition: all 0.3s ease;
+    animation: neonGlow 1.5s ease-in-out infinite alternate;
+    text-transform: uppercase;
+  }
+
+  .cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #1e90ff, 0 0 60px #00bfff, 0 0 90px #1e90ff;
+  }
+
+  @keyframes neonGlow {
+    from { box-shadow: 0 0 15px #1e90ff, 0 0 30px #00bfff, 0 0 45px #1e90ff; }
+    to { box-shadow: 0 0 25px #1e90ff, 0 0 50px #00bfff, 0 0 75px #1e90ff; }
+  }
+
+  @media (max-width: 768px) {
+    .cta-button {
+      font-size: 18px;
+      padding: 14px 35px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="poster-container">
+  <img src="https://yappiest-green-2mun0ipzl0.edgeone.app/IMG_20260220_141814_218.jpg" alt="500% Bonus Poster">
+</div>
+
+<div class="cta-container">
+  <button class="cta-button" onclick="redirectUser()">Play Now</button>
+</div>
+
+<script>
+  function redirectUser() {
+    window.location.href = 'https://lkhp.cc/38d71e98';
+  }
+</script>
+
+</body>
+</html>
